@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "船舶招投标采购机会雷达"
+display_name_en: "Ship Tender & Procurement Opportunity Radar"
+short_description: "发现船舶建造修理、购置租赁与船用设备机会"
+description: "查询各类船舶建造、修理改装、购置租赁、拆解及船用设备、船舶检验登记公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $ship-procurement-opportunity-radar 查找船舶招投标采购机会，按公告原文核验船型、标的类型、金额口径与关键时间。"
+examples_zh:
+  - "查全国近30天船舶招投标采购公告，先看第1页。"
+  - "查江苏船舶建造、修理改装、购置租赁和船用设备项目，区分整船、设备与服务。"
+  - "分析近6个月船舶公告的地区、船型、标的类型和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide ship tender and procurement notices from the past 30 days, starting with page one."
+  - "Find vessel building, repair/conversion, purchase/charter and marine equipment projects in Jiangsu, separating vessels, equipment and services."
+  - "Analyze the regional, vessel-type, subject-type and procurement-stage distribution of ship notices over six months, stating the sample scope."
+interface:
+  display_name: "船舶招投标采购机会雷达"
+  short_description: "发现船舶建造修理、购置租赁与船用设备机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $ship-procurement-opportunity-radar 查找船舶招投标采购机会。"
